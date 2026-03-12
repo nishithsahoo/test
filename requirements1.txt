@@ -1,5 +1,0 @@
-pandas
-matplotlib
-wordcloud
-deep-translator
-tqdm
